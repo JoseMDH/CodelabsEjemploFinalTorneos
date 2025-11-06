@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">TourneyManager</string>
+    <string name="placeholder_search_tournament">Buscar torneos...</string>
+
+    <!-- Navegación -->
+    <string name="bottom_navigation_tournaments">Torneos</string>
+    <string name="bottom_navigation_matches">Partidos</string>
+    <string name="bottom_navigation_teams">Equipos</string>
+    <string name="bottom_navigation_profile">Perfil</string>
+
+    <!-- Secciones -->
+    <string name="tournament_categories">Categorías</string>
+    <string name="active_tournaments">Torneos Activos</string>
+
+    <!-- Categorías -->
+    <string name="category_local">Local</string>
+    <string name="category_regional">Regional</string>
+    <string name="category_amateur">Amateur</string>
+    <string name="category_professional">Profesional</string>
+    <string name="category_youth">Juvenil</string>
+    <string name="category_women">Femenino</string>
+
+    <!-- Torneos -->
+    <string name="tournament_champions_league">Liga de Campeones</string>
+    <string name="tournament_local_cup">Copa Local</string>
+    <string name="tournament_summer_league">Liga de Verano</string>
+    <string name="tournament_inter_barrios">Inter Barrios</string>
+    <string name="tournament_futsal_pro">Futsal Pro</string>
+    <string name="tournament_veterans_cup">Copa Veteranos</string>
+</resources>
